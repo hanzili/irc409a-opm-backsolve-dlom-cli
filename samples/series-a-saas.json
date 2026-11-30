@@ -1,0 +1,103 @@
+{
+  "companyName": "CloudLedger Analytics, Inc.",
+  "valuationDate": "2026-09-30",
+  "purpose": "irc_409a",
+  "timeToLiquidityYears": 3,
+  "volatility": 0.58,
+  "riskFreeRate": 0.0425,
+  "dividendYield": 0,
+  "shareClasses": [
+    {
+      "id": "common",
+      "name": "Common Stock",
+      "kind": "common",
+      "shares": 5000000,
+      "issuePrice": 0,
+      "liquidationMultiple": 0,
+      "seniority": 0,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "options",
+      "name": "2024 EIP Option Pool",
+      "kind": "options",
+      "shares": 1500000,
+      "issuePrice": 0.55,
+      "liquidationMultiple": 0,
+      "seniority": 0,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "seed",
+      "name": "Series Seed Preferred",
+      "kind": "preferred",
+      "shares": 2500000,
+      "issuePrice": 2,
+      "liquidationMultiple": 1,
+      "seniority": 1,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "series_a",
+      "name": "Series A Preferred",
+      "kind": "preferred",
+      "shares": 3000000,
+      "issuePrice": 4,
+      "liquidationMultiple": 1,
+      "seniority": 2,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": true
+    }
+  ],
+  "dlomModel": "finnerty",
+  "customDlomPct": 0.24,
+  "dlomRestrictionYears": 3,
+  "syncDlomTermWithOpm": true,
+  "dlocPct": 0,
+  "giftBlockPct": 0.1,
+  "weightOpmBacksolve": 0.65,
+  "weightGpcComps": 0.35,
+  "weightPwerm": 0,
+  "gpc": {
+    "revenueOrArr": 2400000,
+    "ebitda": -3200000,
+    "peerEvArrMultiple": 6.5,
+    "peerEvEbitdaMultiple": 18,
+    "arrMultipleWeight": 1,
+    "privateCompanyHaircutPct": 0.2,
+    "cashAndEquivalents": 9800000,
+    "totalDebt": 0,
+    "directNavOverride": null
+  },
+  "pwermDiscountRate": 0.22,
+  "pwermScenarios": [
+    {
+      "id": "ipo",
+      "name": "IPO / High-Growth Exit",
+      "probability": 0.2,
+      "exitEquityValue": 180000000,
+      "timeToExitYears": 3.5
+    },
+    {
+      "id": "ma",
+      "name": "Strategic M&A",
+      "probability": 0.5,
+      "exitEquityValue": 65000000,
+      "timeToExitYears": 3
+    },
+    {
+      "id": "stay_private",
+      "name": "Stay Private / Flat Exit",
+      "probability": 0.3,
+      "exitEquityValue": 22000000,
+      "timeToExitYears": 3.5
+    }
+  ]
+}

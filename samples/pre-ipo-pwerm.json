@@ -1,0 +1,103 @@
+{
+  "companyName": "StrataCloud Infrastructure, Inc.",
+  "valuationDate": "2026-09-30",
+  "purpose": "irc_409a",
+  "timeToLiquidityYears": 1.5,
+  "volatility": 0.52,
+  "riskFreeRate": 0.044,
+  "dividendYield": 0,
+  "shareClasses": [
+    {
+      "id": "common",
+      "name": "Common Stock",
+      "kind": "common",
+      "shares": 12000000,
+      "issuePrice": 0,
+      "liquidationMultiple": 0,
+      "seniority": 0,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "options",
+      "name": "Vested & Unvested Options",
+      "kind": "options",
+      "shares": 3000000,
+      "issuePrice": 3.4,
+      "liquidationMultiple": 0,
+      "seniority": 0,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "series_ab",
+      "name": "Series A/B Preferred (1x Non-Part)",
+      "kind": "preferred",
+      "shares": 6000000,
+      "issuePrice": 5,
+      "liquidationMultiple": 1,
+      "seniority": 1,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "series_c",
+      "name": "Series C Preferred (1x Non-Part)",
+      "kind": "preferred",
+      "shares": 4000000,
+      "issuePrice": 12.5,
+      "liquidationMultiple": 1,
+      "seniority": 2,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": true
+    }
+  ],
+  "dlomModel": "finnerty",
+  "customDlomPct": 0.14,
+  "dlomRestrictionYears": 1.5,
+  "syncDlomTermWithOpm": true,
+  "dlocPct": 0,
+  "giftBlockPct": 0.1,
+  "weightOpmBacksolve": 0.15,
+  "weightGpcComps": 0.25,
+  "weightPwerm": 0.6,
+  "gpc": {
+    "revenueOrArr": 48000000,
+    "ebitda": 7200000,
+    "peerEvArrMultiple": 7.5,
+    "peerEvEbitdaMultiple": 28,
+    "arrMultipleWeight": 0.75,
+    "privateCompanyHaircutPct": 0.15,
+    "cashAndEquivalents": 42000000,
+    "totalDebt": 5000000,
+    "directNavOverride": null
+  },
+  "pwermDiscountRate": 0.18,
+  "pwermScenarios": [
+    {
+      "id": "ipo",
+      "name": "NASDAQ / NYSE IPO",
+      "probability": 0.5,
+      "exitEquityValue": 440000000,
+      "timeToExitYears": 1.25
+    },
+    {
+      "id": "ma",
+      "name": "Strategic M&A",
+      "probability": 0.3,
+      "exitEquityValue": 270000000,
+      "timeToExitYears": 1.75
+    },
+    {
+      "id": "stay_private",
+      "name": "Stay Private / Growth Hold",
+      "probability": 0.2,
+      "exitEquityValue": 135000000,
+      "timeToExitYears": 3
+    }
+  ]
+}

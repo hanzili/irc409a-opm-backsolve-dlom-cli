@@ -1,0 +1,103 @@
+{
+  "companyName": "Vectra Robotics Corp.",
+  "valuationDate": "2026-09-30",
+  "purpose": "irc_409a",
+  "timeToLiquidityYears": 2.75,
+  "volatility": 0.62,
+  "riskFreeRate": 0.043,
+  "dividendYield": 0,
+  "shareClasses": [
+    {
+      "id": "common",
+      "name": "Common Stock",
+      "kind": "common",
+      "shares": 5500000,
+      "issuePrice": 0,
+      "liquidationMultiple": 0,
+      "seniority": 0,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "options",
+      "name": "Employee Option Pool",
+      "kind": "options",
+      "shares": 1500000,
+      "issuePrice": 1.1,
+      "liquidationMultiple": 0,
+      "seniority": 0,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "series_a",
+      "name": "Series A Preferred (1x Non-Part)",
+      "kind": "preferred",
+      "shares": 3125000,
+      "issuePrice": 3.2,
+      "liquidationMultiple": 1,
+      "seniority": 1,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    },
+    {
+      "id": "series_b",
+      "name": "Series B Preferred (1x Part, 3x Cap)",
+      "kind": "preferred",
+      "shares": 3125000,
+      "issuePrice": 8,
+      "liquidationMultiple": 1,
+      "seniority": 2,
+      "participating": true,
+      "participationCapMultiple": 3,
+      "isBacksolveAnchor": true
+    }
+  ],
+  "dlomModel": "finnerty",
+  "customDlomPct": 0.25,
+  "dlomRestrictionYears": 2.75,
+  "syncDlomTermWithOpm": true,
+  "dlocPct": 0,
+  "giftBlockPct": 0.1,
+  "weightOpmBacksolve": 1,
+  "weightGpcComps": 0,
+  "weightPwerm": 0,
+  "gpc": {
+    "revenueOrArr": 14000000,
+    "ebitda": -2000000,
+    "peerEvArrMultiple": 5.5,
+    "peerEvEbitdaMultiple": 16,
+    "arrMultipleWeight": 1,
+    "privateCompanyHaircutPct": 0.2,
+    "cashAndEquivalents": 21000000,
+    "totalDebt": 3000000,
+    "directNavOverride": null
+  },
+  "pwermDiscountRate": 0.2,
+  "pwermScenarios": [
+    {
+      "id": "ipo",
+      "name": "IPO Exit",
+      "probability": 0.25,
+      "exitEquityValue": 260000000,
+      "timeToExitYears": 2.5
+    },
+    {
+      "id": "ma",
+      "name": "Strategic Acquisition",
+      "probability": 0.5,
+      "exitEquityValue": 115000000,
+      "timeToExitYears": 2.75
+    },
+    {
+      "id": "stay_private",
+      "name": "Downside / Flat",
+      "probability": 0.25,
+      "exitEquityValue": 42000000,
+      "timeToExitYears": 3
+    }
+  ]
+}

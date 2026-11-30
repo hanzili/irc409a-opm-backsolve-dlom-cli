@@ -1,0 +1,41 @@
+{
+  "name": "irc409a-opm-backsolve-dlom-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for IRC 409A & IRS Form 709 private-company equity valuation: AICPA Practice Aid OPM Backsolve Black-Scholes breakpoint waterfall (non-participating, participating & capped preferred, option pools, <$0.0001 convergence, 100% V0 conservation), Finnerty (2012) / Chaffe (1993) / Longstaff (1995) put-option DLOM, multiplicative 1-(1-DLOC)(1-DLOM) audit guardrails, GPC EV/ARR & EV/EBITDA comps, PWERM exit waterfalls, and 5x5 Volatility x Term sensitivity.",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs"
+  },
+  "bin": {
+    "val409a": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "409a",
+    "valuation",
+    "opm-backsolve",
+    "black-scholes",
+    "dlom",
+    "dloc",
+    "startup-equity",
+    "cap-table",
+    "form-709",
+    "cli",
+    "local-first",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://val409a.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/irc409a-opm-backsolve-dlom-cli.git"
+  }
+}

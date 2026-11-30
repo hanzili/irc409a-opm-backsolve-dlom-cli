@@ -1,0 +1,60 @@
+{
+  "companyName": "Meridian Family Holdings, LLC",
+  "valuationDate": "2026-09-30",
+  "purpose": "form_709_estate",
+  "timeToLiquidityYears": 4,
+  "volatility": 0.38,
+  "riskFreeRate": 0.042,
+  "dividendYield": 0.02,
+  "shareClasses": [
+    {
+      "id": "llc_units",
+      "name": "Class B Non-Voting LLC Units",
+      "kind": "common",
+      "shares": 1000000,
+      "issuePrice": 0,
+      "liquidationMultiple": 0,
+      "seniority": 0,
+      "participating": false,
+      "participationCapMultiple": null,
+      "isBacksolveAnchor": false
+    }
+  ],
+  "dlomModel": "custom",
+  "customDlomPct": 0.25,
+  "dlomRestrictionYears": 4,
+  "syncDlomTermWithOpm": true,
+  "dlocPct": 0.15,
+  "giftBlockPct": 0.2,
+  "weightOpmBacksolve": 0,
+  "weightGpcComps": 1,
+  "weightPwerm": 0,
+  "gpc": {
+    "revenueOrArr": 4800000,
+    "ebitda": 1250000,
+    "peerEvArrMultiple": 2.5,
+    "peerEvEbitdaMultiple": 9.5,
+    "arrMultipleWeight": 0,
+    "privateCompanyHaircutPct": 0.15,
+    "cashAndEquivalents": 1400000,
+    "totalDebt": 1493750,
+    "directNavOverride": 10000000
+  },
+  "pwermDiscountRate": 0.14,
+  "pwermScenarios": [
+    {
+      "id": "sale",
+      "name": "Third-Party Asset Sale",
+      "probability": 0.4,
+      "exitEquityValue": 12500000,
+      "timeToExitYears": 4
+    },
+    {
+      "id": "hold",
+      "name": "Long-Term Hold / Distribution",
+      "probability": 0.6,
+      "exitEquityValue": 9800000,
+      "timeToExitYears": 5
+    }
+  ]
+}
