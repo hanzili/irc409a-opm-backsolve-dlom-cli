@@ -5,7 +5,16 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-brightgreen.svg)](package.json)
 [![Tests: 47 Passing](https://img.shields.io/badge/Tests-47%20passing-brightgreen.svg)](test/engine.test.mjs)
 
-A zero-dependency, 100% offline Node.js CLI & ESM library (`val409a`) for startup CFOs, valuation analysts, equity compensation teams, and estate-tax advisors running **IRC §409A / ASC 718 stock-option strike valuations** and **IRS Form 709 minority LLC/S-Corp gift valuations** — with **zero cap tables, financing term sheets, ARR projections, or exit scenarios ever leaving your machine**:
+A zero-dependency, 100% offline Node.js CLI & ESM library (`val409a`) for startup CFOs, valuation analysts, equity compensation teams, and estate-tax advisors running **IRC §409A / ASC 718 stock-option strike valuations** and **IRS Form 709 minority LLC/S-Corp gift valuations** — with **zero cap tables, financing term sheets, ARR projections, or exit scenarios ever leaving your machine**.
+
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Run AICPA OPM Backsolve Black-Scholes breakpoint waterfalls, Finnerty/Chaffe/Longstaff DLOM comparisons, multiplicative Form 709 DLOC×DLOM schedules, PWERM waterfalls, and 5×5 sensitivity heatmaps completely client-side — zero cap-table OAuth or server uploads. Launch **[Valuation409ASheet (`https://val409a.hanzilla.co`)](https://val409a.hanzilla.co)**
+
+> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
+> For teammates wanting browser-local 6-tab 409A / Form 709 `.xlsx` & clean Valuation Support Memo PDFs (0 bytes uploaded): **[Valuation409ASheet Free Demo](https://val409a.hanzilla.co)** · **[One-Time Pack ($29, 25 exports, No Subscription)](https://buy.stripe.com/dRm5kF3zP5EhcPyfcTgQE0i)** · **[Firm Annual Unlimited ($299/yr, Stripe PDF Invoice)](https://buy.stripe.com/7sYbJ3fix4Ad02M3ubgQE0j)** · Use code **`FIRM20`** at checkout for **20% off**.
+
+**More Local-First Finance Tools:** [All Tools (`tools.hanzilla.co`)](https://tools.hanzilla.co) · [StatementSheet (Bank PDF → Excel)](https://statements.hanzilla.co) · [BookBridge (CSV → QuickBooks `.qbo`)](https://qboconvert.hanzilla.co) · [SuperbillLocal (Zero-PHI Superbills)](https://superbill.hanzilla.co) · [RentRollSheet](https://rentroll.hanzilla.co) · [ASC842Sheet](https://asc842.hanzilla.co) · [CashFlow13Week](https://cashflow13.hanzilla.co) · [CapSheet](https://capsheet.hanzilla.co) · [CostSegSheet](https://costseg.hanzilla.co)
+
+### What It Computes
 
 1. **AICPA Practice Aid OPM Backsolve Black-Scholes Breakpoint Waterfall:** Dynamically builds exact exit breakpoints across Common Stock, Option Pools (with exercise strike `E`), stacked Senior and Pari Passu Preferred tiers, Non-Participating `1x+` Preferred conversions, and Participating Preferred (both uncapped double-dip and capped + above-cap conversion). Runs bisection convergence to `< $0.0001` anchor preferred Original Issue Price (OIP) precision with exact **100.0000% `V0` conservation** (`$0.00` variance across tranches and share classes).
 2. **Quantitative Put-Option DLOM Models:** Side-by-side calculation of **Finnerty (2012) Average-Strike Put**, **Chaffe (1993) Protective Put**, **Longstaff (1995) Lookback Upper Bound** (with explicit `>100%` high-volatility cap alert), **50/50 Finnerty/Chaffe Blend**, and **Custom** empirical override.
@@ -13,9 +22,6 @@ A zero-dependency, 100% offline Node.js CLI & ESM library (`val409a`) for startu
 4. **GPC Market Comps (`EV/ARR` & `EV/EBITDA`), PWERM Exit Waterfalls & Blended Weighting:** Supports public-peer EV/ARR and EV/EBITDA blends (automatically shifting to 100% EV/ARR when `EBITDA <= 0`), private-company haircuts, Cash − Debt equity bridges, Direct Control NAV overrides, deterministic PWERM exit waterfalls discounted at cost of equity, and normalized `100%` weighting reconciliation.
 5. **5×5 Volatility (`σ`) × Time-to-Liquidity (`T`) Sensitivity Matrix:** Stress-tests `σ` across `±15%` and `T` across `±1.0 yr` in a 25-cell grid reporting implied equity value, DLOM, final 409A common strike, and Common-to-Preferred ratio.
 6. **CI / Audit Guardrails:** Exit code `2` triggers for automated valuation & equity pipelines (`--fail-on-high-ratio`, `--fail-on-additive-error`, `--fail-on-unconverged`) with Markdown, `--json`, and `--csv` outputs.
-
-> **Prefer an interactive 100% browser-local IRC §409A & Form 709 Valuation Workbench with live OPM breakpoint charts, DLOM comparison plots, 5×5 sensitivity heatmaps, Excel (`.xlsx`) audit workpapers, and PDF valuation memos (zero cap-table data uploaded to any server)?**
-> Use **[Valuation409ASheet (`https://val409a.hanzilla.co`)](https://val409a.hanzilla.co)** · Explore the full offline finance toolkit at **[tools.hanzilla.co (`https://tools.hanzilla.co`)](https://tools.hanzilla.co)**.
 
 ## Quickstart
 
